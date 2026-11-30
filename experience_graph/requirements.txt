@@ -1,0 +1,15 @@
+# Model API
+openai>=1.0.0
+
+# Dataset loaders and evaluation
+human-eval
+evalplus
+datasets
+
+# Retrieval and experiment runtime
+numpy
+faiss-cpu
+torch
+sentence-transformers
+transformers
+tqdm

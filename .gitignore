@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.venv/
+experience_graph/tests/
+*.pyc
+runs/
+data/
+*.bak_*
+*.log
+/*.sh
