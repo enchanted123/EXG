@@ -108,3 +108,9 @@ If you use EXG in your research, please cite the KDD 2027 paper.
   url       = {https://doi.org/10.1145/3862868.3871287}
 }
 ```
+
+## License
+
+EXG's original software is available under the [MIT License](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for adapted components.
+
+The images in `assets/` are Figures 1 and 3 from the [KDD 2027 paper](https://doi.org/10.1145/3862868.3871287), © 2027 by the authors, rendered as PNGs. They are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).

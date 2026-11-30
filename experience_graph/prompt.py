@@ -922,6 +922,7 @@ def _parse_reasoningbank_items(text: str, max_items: int = 3) -> List[str]:
 
     return items[:max_items]
 
+# A-MEM prompts adapted for EXG's note format. See THIRD_PARTY_NOTICES.md.
 def build_amem_metadata_messages(content: str) -> List[Dict[str, str]]:
     return [
         {"role": "system", "content": "Return only a valid JSON object."},
@@ -980,6 +981,7 @@ def build_amem_link_messages(note: Dict[str, Any], neighbor_notes: List[Dict[str
     ]
 
 
+# ReasoningBank prompts adapted for EXG's task format. See THIRD_PARTY_NOTICES.md.
 REASONINGBANK_SUCCESSFUL_SI = """
 You are an expert in task-solving agents. You will be given a task, the agent output,
 and feedback showing that the agent successfully solved the task.

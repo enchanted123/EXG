@@ -155,6 +155,7 @@ def _evalplus_groundtruth(problem: Dict[str, Any]) -> Dict[str, Any]:
     return groundtruth
 
 
+# Comparator logic adapted from EvalPlus for Windows. See THIRD_PARTY_NOTICES.md.
 def _evalplus_windows_suite(
     solution: str,
     inputs: List[Any],
